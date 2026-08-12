@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 75px;
+    background: #ffffff;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 0 50px;
+}
+
+.nav-left a {
+    text-decoration: none;
+    color: #2b2b2b;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 0.25px;
+}
+
+.nav-center {
+    flex: 1;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #1a1a1a;
+    letter-spacing: 3px;
+    font-weight: 200;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 0 50px;
+    height: 100%;
+    background: #FFD8F1;
+    min-width: 130px;
+}
+
+.nav-right a {
+    text-decoration: none;
+    color: #2b2b2b;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 0.25px;
+}
+
+.nav-right img {
+    height: 25px;
+    width: 25px;
+    cursor: pointer;
+}
+
+.nav-menu {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10.5px;
+    font-weight: 300;
+    color: #2b2b2b;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+}
+
+#page-home {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.home-banner img {
+    width: 99.27vw;
+}
+
+.CTA_Buy img {
+    width: 350px;
+}
+
+.image-wrapper {
+    position: relative;
+    display: flex;
+    gap: 25px;
+}
+
+.image-wrapper img {
+    height: 350px;
+    width: 250px;
+    object-fit: cover;
+}
+
+.image-wrapper #enfeite1 {
+    position: absolute;
+    left: -350px;
+    object-fit: contain;
+}
+
+.image-wrapper #enfeite2 {
+    position: absolute;
+    right: -350px;
+    object-fit: contain;
+    transform: rotate(180deg);
+}
+
+.Collection-wrapper {
+    width: 100%;
+    background: #FFD8F1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 75px;
+    padding: 50px 200px;
+    font-size: 20px;
+}
+
+.Summer-26 {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 0px 150px;
+    width: 100%;
+}
+
+#Summer-26 {
+    width: 159px;
+    height: 83px;
+}
+
+.Summer-26 .Description {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+#Summer-26-Description {
+    width: 301px;
+    height: 89px;
+}
+
+#Summer-26-Video {
+    aspect-ratio: 16/9;
+    width: 100%;
+}
+
+.CTA-wrapper {
+    display: flex;
+    justify-content: space-around;
+    padding: 0px 150px;
+    width: 100%;
+}
+
+.buttom {
+    width: 250px;
+    height: 50px;
+    margin: 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFD8F1;
+    font-size: 20px;
+}
+
+.CTA-Subscribe {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    padding: 0px 150px;
+    gap: 100px;
+    width: 97.5%;
+    margin-top: 50px;
+}
+
+#foto6 {
+    width: 100%;
+}
+
+.Subscribe-Description {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 150px;
+}
+
+.Subscribe-Description p {
+    width: 450px;
+    font-size: 20px;
+}
+
+form {
+    width: 750px;
+    height: 350px;
+    background-image: url(form.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+form p {
+    font-size: 20px;
+}
+
+.email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+input {
+    width: 550px;
+    height: 50px;
+    background-image: url(email.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    border: none;
+    padding: 0 35px 5px 35px;
+}
+
+input:focus {
+    outline: none;
+}
+
+button {
+    width: 150px;
+    height: 50px;
+    background-color: none;
+    background-image: url(login.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+}
